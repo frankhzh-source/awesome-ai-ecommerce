@@ -96,6 +96,8 @@
 - **[Live Streaming Data Flywheel System](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/%E7%9B%B4%E6%92%AD%E8%BF%90%E8%90%A5%E6%95%B0%E6%8D%AE%E9%A3%9E%E8%BD%AE_%E5%8A%9F%E8%83%BD%E4%BD%93%E7%B3%BB%E6%89%8B%E5%86%8C.md)** — Complete data-driven live streaming operations system. Six-layer architecture integrating the "Six Swords" script system, Douyin CORE methodology, 5-dimension × 4-rate analytics, and 46-point anchor training framework.
 - **[Douyin Live Data AI Solution](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/%E4%B8%89%E7%BA%A7%E5%8F%91%E5%B8%83%E5%B7%A5%E4%BD%9C%E6%B5%81.md)** — Three-tier content publishing pipeline for Douyin live streaming data analysis and commercial content distribution.
 
+- **[Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report](https://arxiv.org/abs/2608.15763)** — Describes a digital-avatar agent deployed in Taobao Live, covering skill and tool orchestration, adaptation to changing business rules, serving latency, and a production A/B study.
+
 ---
 
 ## Model Comparison & Evaluation
