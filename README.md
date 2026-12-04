@@ -102,6 +102,7 @@
 
 ### Benchmarks & Model Selection
 
+- **[QuestStudio Product Fidelity Benchmark](https://queststudio.io/free-tools/product-fidelity-benchmark)** — Side-by-side product-image examples and a checklist for checking shape, color, and lettering against a source image.
 - **[AI Model Inference Benchmarks for E-commerce](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/%E7%94%B5%E5%95%86AI%E6%A8%A1%E5%9E%8B%E9%80%89%E5%9E%8B_%E6%8E%A8%E7%90%86_%E5%9B%BE%E5%83%8F_%E8%A7%86%E9%A2%91.md)** — Side-by-side comparison of LLMs, image gen, and video gen models. Cost per task, latency, and quality scores.
 - **[Danfen Rose: Reference Image + Material Prompt Case Study](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/AIGC_%E8%BE%BE%E8%8A%AC%E5%A5%87%E7%A0%81%E6%B4%9B%E7%A5%9E%E7%8E%AB%E7%91%B0_Prompt%E5%AE%9E%E6%88%98_%E5%8F%82%E8%80%83%E5%9B%BE%2B%E6%9D%90%E8%B4%A8.md)** — Real-world benchmark comparing Seedream, Midjourney, and FLUX for detailed product imagery.
 
