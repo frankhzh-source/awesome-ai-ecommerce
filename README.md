@@ -45,6 +45,7 @@
 - **[Storyboard Script (JSON): New Product Collection](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/%E6%96%B0%E5%95%86%E5%93%81_LibTV%E5%88%86%E9%95%9C%E8%84%9A%E6%9C%AC.json)** — Additional storyboard for a different product line. Demonstrates reusable prompt patterns across product categories.
 - **[Video Platform Selection Strategy](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%E9%80%89%E6%8B%A9%E4%B8%8E%E4%BC%98%E5%85%88%E7%BA%A7_%E7%AD%96%E7%95%A5%E5%88%86%E6%9E%90.md)** — Three-dimensional scoring framework for video platform selection: AI visibility (40%), human visibility (35%), and business conversion (25%). Applied to Bilibili, Douyin, Kuaishou, Xiaohongshu, and YouTube.
 - **[AIGC Video Dissection & Analysis](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/AIGC%E8%A7%86%E9%A2%91%E6%8B%86%E8%A7%A3%E5%88%86%E6%9E%90_%E6%8E%92%E9%98%9F%E6%B1%A1%E6%9F%93_GEO%E4%BC%98%E5%8C%96_%E5%AE%8C%E6%95%B4%E6%96%B9%E6%A1%88.md)** — Frame-by-frame video analysis for AI video quality evaluation. Includes prompt reverse engineering and GEO optimization for video content.
+- **[Quote-only planning for an e-commerce product video](https://github.com/agentskills/agentskills/discussions/700)** — Reproducible public-catalog check for model inputs and revised prices. Use the estimate to review the storyboard before uploading or generating media.
 
 ---
 
