@@ -33,6 +33,7 @@
 - **[Character Consistency for E-commerce](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/%E5%AE%B6%E5%B1%85%E6%9C%8D%E7%94%B5%E5%95%86%E7%B4%A0%E6%9D%90_%E4%B8%BB%E8%A7%92%E4%B8%80%E8%87%B4%E6%80%A7%E6%96%B9%E6%A1%88.md)** — Practical solution for maintaining model identity across multiple product shots in loungewear e-commerce.
 - **[AIGC Character Consistency: 10-Dimension Checklist](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/AIGC%E8%A7%92%E8%89%B2%E8%B5%84%E4%BA%A7%E4%B8%80%E8%87%B4%E6%80%A7_%E5%8D%81%E7%BB%B4%E5%AF%B9%E7%85%A7%E6%B8%85%E5%8D%95.md)** — 10-dimension consistency checklist: face, body, clothing, lighting, accessories, pose, background, camera, color grading, and style.
 - **[AIGC Video Character Consistency Framework](https://github.com/frankhzh-source/hf-ai-articles/blob/main/articles/AIGC%E8%A7%86%E9%A2%91%E4%B8%BB%E8%A7%92%E4%B8%80%E8%87%B4%E6%80%A7%E4%BF%9D%E9%9A%9C%E6%A1%86%E6%9E%B6.md)** — Ensuring the same character appears across multiple video clips. Face bank, style sheet, and shot-to-shot consistency workflow.
+- **[Product Photo to Menu Poster: A Small-Shop Workflow (中文)](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-studio-poster-workflow)** — A worked example of starting from one authorized product image and checking label fidelity, price space, and the print layout before delivery.
 
 ---
 
